@@ -1,7 +1,6 @@
 
     body {
-        overflow-x: hidden;
-        overflow-y: hidden;
+        overflow:hidden;
     }
 
     * {
@@ -23,6 +22,8 @@
 
     .housediv {
         background-image: url(./trafficanimation-master/ilustrasion-scene.png);
+        background-repeat: no-repeat;
+        margin-left: 20px;
         height: 40vh;
         display: flex;
         flex-direction: column;
@@ -31,22 +32,23 @@
   
 
     .streetlight {
-        background-color: #313030;
-        height: 3rem;
-        display: block;
+        background-color: #333333;
+        position: relative;
+        height: 10vh;
         width: 100%;
+        z-index: 6;
     }
 .l1{
     height:17vh; transform: translate( 250px, -80px); position:absolute; z-index: 1 
 }
 .l2{
-    height:28vh; transform: translate( 350px, -130px); position:absolute; z-index: 1 
+    height:28vh; transform: translate( 250px, -130px); position:absolute; z-index: 1 
 }.l3{
     height:17vh; transform: translate( 650px, -80px); position:absolute; z-index: 1 
 }.l4{
-    height:28vh; transform: translate( 900px, -130px); position:absolute; z-index: 1 
+    height:28vh; transform: translate( 1200px, -130px); position:absolute; z-index: 1 
 }.l5{
-    height:17vh; transform: translate( 1150px, -80px); position:absolute; z-index: 1 
+    height:17vh; transform: translate( 900px, -80px); position:absolute; z-index: 1 
 }
 
 @keyframes bike-move {
@@ -66,6 +68,7 @@
 }
 .helicopter{
     animation: helicopter-move 4s linear infinite;
+    margin-top: -60px;    
   
 }
 @keyframes helicopter-move {
@@ -96,8 +99,8 @@
     
 }
 .size{
-    width: 190px;
-    height: 170px;
+    width: 150px;
+    height: 140px;
     position: absolute;
     bottom: 60%;
     animation: man-movement 5s infinite  linear;
@@ -107,16 +110,20 @@
     animation: woman-movement 5s infinite  linear;
 
 }
-.truck{
-    top: 40%;
-    animation: man-movement 3s infinite  linear;
-
-}
 .taxii{
     top: 30%;
     animation: man-movement 6s infinite  linear;
-
+        height: 200px;
+    width: 200px;
 }
+.truck{
+    top: 45%;
+    animation: man-movement 3s infinite  linear;
+    height: 200px;
+    width: 200px;
+    z-index: 5;
+}
+
 
 
 @keyframes woman-movement {
@@ -155,7 +162,7 @@
   .submain2 {
         background-image: url(trafficanimation-master/road.png);
         background-size: 100% 100%;
-        height: 30vh;
+        height: 31vh;
         background-repeat: no-repeat;
         position: relative;
         
@@ -163,14 +170,14 @@
     .yellow_carr{
         width: 200px;
         position: absolute;
-        top:40%;
+        top:30%;
         animation: sports-car-move 3s linear  infinite;
 
     }
     .sportcar{
         width: 200px;
         position: absolute;
-        bottom: 70% ;
+        bottom: 55% ;
         left: 30%;
         animation: sports-car-move 2s linear  infinite;
     }
@@ -178,7 +185,7 @@
         position: absolute;
         width: 200px;
         left: 10%;
-        bottom: 20px;
+        bottom: -20px;
         animation: sports-car-move 4s linear  infinite;
 
     }
