@@ -1,0 +1,2 @@
+1. Recreate the animation found at:  [Animation](https://olutayo333.github.io/trafficanimation/)
+1. Convert the figma design found at : [QR Generator](https://www.figma.com/design/7d7iDGO6D3xL8lHYQVkWhx/QR-Code-Generator?node-id=0-1&t=qc21G5Lxb7oRF6BC-1)

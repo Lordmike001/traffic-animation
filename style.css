@@ -1,0 +1,192 @@
+
+    body {
+        overflow-x: hidden;
+        overflow-y: hidden;
+    }
+
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    .submain1 {
+        background-image: url(./trafficanimation-master/skye.jpg);
+        width: 100%;
+        height: 35vh;
+        position: relative;
+    }
+
+    .main {}
+
+
+
+    .housediv {
+        background-image: url(./trafficanimation-master/ilustrasion-scene.png);
+        height: 40vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+  
+
+    .streetlight {
+        background-color: #313030;
+        height: 3rem;
+        display: block;
+        width: 100%;
+    }
+.l1{
+    height:17vh; transform: translate( 250px, -80px); position:absolute; z-index: 1 
+}
+.l2{
+    height:28vh; transform: translate( 350px, -130px); position:absolute; z-index: 1 
+}.l3{
+    height:17vh; transform: translate( 650px, -80px); position:absolute; z-index: 1 
+}.l4{
+    height:28vh; transform: translate( 900px, -130px); position:absolute; z-index: 1 
+}.l5{
+    height:17vh; transform: translate( 1150px, -80px); position:absolute; z-index: 1 
+}
+
+@keyframes bike-move {
+    0%{
+        transform: translateX(1520px);
+
+    }
+    100%{
+        transform: translatex(-120px);
+        
+    }
+}
+
+.bike1{
+    animation: bike-move 3s linear infinite;
+    
+}
+.helicopter{
+    animation: helicopter-move 4s linear infinite;
+  
+}
+@keyframes helicopter-move {
+           0%{
+        transform: translateX(1420px);
+    }
+    100%{
+        transform: translatex(-120px);
+    }   
+}
+.aeroplane{
+        animation: aeroplane-move 2s linear infinite;
+
+}
+@keyframes aeroplane-move {
+       0%{
+        transform: translateX(1520px);
+    }
+    100%{
+        transform: translatex(-120px);
+    }   
+}
+
+.yellow-taxi{
+    width: 200px;
+    height: 200px;
+        animation: aeroplane-move 2s linear infinite;
+    
+}
+.size{
+    width: 190px;
+    height: 170px;
+    position: absolute;
+    bottom: 60%;
+    animation: man-movement 5s infinite  linear;
+}
+
+.woman{
+    animation: woman-movement 5s infinite  linear;
+
+}
+.truck{
+    top: 40%;
+    animation: man-movement 3s infinite  linear;
+
+}
+.taxii{
+    top: 30%;
+    animation: man-movement 6s infinite  linear;
+
+}
+
+
+@keyframes woman-movement {
+    0%{
+        transform: translateX(-500px);
+    }
+    100%{
+        transform: translateX(1600px);
+    }
+}
+
+@keyframes man-movement {
+    0%{
+        transform: translateX(1600px);
+    }
+    100%{
+        transform: translateX(-300px);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  .submain2 {
+        background-image: url(trafficanimation-master/road.png);
+        background-size: 100% 100%;
+        height: 30vh;
+        background-repeat: no-repeat;
+        position: relative;
+        
+    }
+    .yellow_carr{
+        width: 200px;
+        position: absolute;
+        top:40%;
+        animation: sports-car-move 3s linear  infinite;
+
+    }
+    .sportcar{
+        width: 200px;
+        position: absolute;
+        bottom: 70% ;
+        left: 30%;
+        animation: sports-car-move 2s linear  infinite;
+    }
+    .yellow_truck{
+        position: absolute;
+        width: 200px;
+        left: 10%;
+        bottom: 20px;
+        animation: sports-car-move 4s linear  infinite;
+
+    }
+    @keyframes sports-car-move {
+        0%{
+            transform: translateX(-1000px);
+        }
+        100%{
+            transform: translateX(1400px);
+        }
+    }
